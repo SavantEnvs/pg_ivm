@@ -1,0 +1,1 @@
+SELECT j, count(*), sum(i), avg(i), min(k), max(k) FROM t1 GROUP BY j

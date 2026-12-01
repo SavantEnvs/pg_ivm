@@ -1,0 +1,1 @@
+SELECT count(*) AS cnt, sum(a) AS s FROM t3

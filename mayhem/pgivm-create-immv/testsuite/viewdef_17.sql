@@ -1,0 +1,1 @@
+SELECT j, sum(i) AS s, count(i) AS c FROM (SELECT * FROM t1 WHERE j <> 0) q GROUP BY j

@@ -1,0 +1,1 @@
+WITH c AS (SELECT a, b FROM t3) SELECT t1.i, c.b FROM t1, c WHERE t1.j = c.a

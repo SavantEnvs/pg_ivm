@@ -1,0 +1,10 @@
+project: savantenvs/pg_ivm
+target: pgivm-dml
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pgivm-dml/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/pgivm_dml
+    libfuzzer: true
+    timeout: 10
+    dictionary: /mayhem/mayhem/pgivm-dml/pgivm-dml.dict

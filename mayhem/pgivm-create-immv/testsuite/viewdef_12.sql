@@ -1,0 +1,1 @@
+SELECT t1.i, s.b FROM t1, LATERAL (SELECT b FROM t3 WHERE t3.a = t1.j) s

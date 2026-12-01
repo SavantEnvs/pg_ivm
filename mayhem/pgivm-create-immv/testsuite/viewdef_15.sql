@@ -1,0 +1,1 @@
+SELECT i, j * 2 AS jj, k || 'x' AS kk FROM t1 WHERE i > 3

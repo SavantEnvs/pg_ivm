@@ -1,0 +1,1 @@
+SELECT DISTINCT t1.j, t3.b FROM t1 JOIN t3 ON t1.j = t3.a JOIN t2 ON t2.j = t3.b

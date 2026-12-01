@@ -1,0 +1,1 @@
+SELECT min(v), max(v), avg(v) FROM t2

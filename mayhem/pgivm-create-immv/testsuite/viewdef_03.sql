@@ -1,0 +1,1 @@
+SELECT t1.i, t1.j, t2.v FROM t1 JOIN t2 ON t1.i = t2.i
