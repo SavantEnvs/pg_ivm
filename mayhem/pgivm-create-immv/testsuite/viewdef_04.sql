@@ -1,0 +1,1 @@
+SELECT t1.j, count(t2.v), sum(t2.v) FROM t1 JOIN t2 ON t1.j = t2.j GROUP BY t1.j

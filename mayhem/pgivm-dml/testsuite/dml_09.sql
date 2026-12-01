@@ -1,0 +1,4 @@
+ALTER TABLE t1 ADD COLUMN z int;
+INSERT INTO t1 VALUES (700, 1, $$a$$, 3);
+CREATE INDEX ON t3 (a);
+UPDATE t3 SET c = c || $$y$$;

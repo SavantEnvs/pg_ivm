@@ -1,0 +1,1 @@
+SELECT s.i, s.j FROM (SELECT i, j FROM t1 WHERE j > 1) s

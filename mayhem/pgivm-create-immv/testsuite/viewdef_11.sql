@@ -1,0 +1,1 @@
+SELECT t1.i, s.c FROM t1, LATERAL (SELECT count(*) AS c FROM t3 WHERE t3.a = t1.j) s

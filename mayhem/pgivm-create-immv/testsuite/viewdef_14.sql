@@ -1,0 +1,1 @@
+SELECT a, b, count(*) FROM t3 WHERE c IS NOT NULL GROUP BY a, b

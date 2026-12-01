@@ -1,0 +1,10 @@
+project: savantenvs/pg_ivm
+target: pgivm-create-immv
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pgivm-create-immv/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/pgivm_create_immv
+    libfuzzer: true
+    timeout: 10
+    dictionary: /mayhem/mayhem/pgivm-create-immv/pgivm-create-immv.dict

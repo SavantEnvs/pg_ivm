@@ -1,0 +1,1 @@
+SELECT x.i, y.j FROM t1 x JOIN t1 y ON x.i = y.j

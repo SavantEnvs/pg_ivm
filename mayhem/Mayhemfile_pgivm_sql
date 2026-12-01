@@ -1,0 +1,10 @@
+project: savantenvs/pg_ivm
+target: pgivm-sql
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pgivm-sql/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/pgivm_sql
+    libfuzzer: true
+    timeout: 10
+    dictionary: /mayhem/mayhem/pgivm-sql/pgivm-sql.dict
